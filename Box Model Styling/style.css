@@ -1,0 +1,16 @@
+.card {
+    width: 350px;
+    height: 220px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 3px solid rgb(75, 3, 3);
+}
+
+
+.card h2 {
+    text-align: center;
+}
+
+.card p {
+    line-height: 1.5;
+}

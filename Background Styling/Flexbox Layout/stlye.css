@@ -1,0 +1,22 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    height: 100vh;
+
+    background-color: rgb(75, 3, 3);
+
+}
+
+.itm{
+
+    background-color: rgb(112, 76, 21);
+    color: rgb(53, 3, 3);
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 18px;
+    
+}

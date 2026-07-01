@@ -1,0 +1,19 @@
+.card {
+    width: 300px;
+    margin: 50px auto;
+    padding: 15px;
+    text-align: center;
+    background-color: white;
+
+    border-radius: 15px;        /* rounded corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* shadow */
+    opacity: 0.95;              /* slight transparency */
+
+    transform: scale(1.05);     /* zoom effect */
+    filter: grayscale(40%);     /* filter effect */
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+}

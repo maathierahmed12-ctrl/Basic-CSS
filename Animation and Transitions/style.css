@@ -1,0 +1,51 @@
+/* Layout */
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.btn {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    background-color: steelblue;
+    color: white;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: darkblue;
+    transform: scale(1.1);
+}
+
+.box {
+    width: 80px;
+    height: 80px;
+    background-color: crimson;
+    border-radius: 10px;
+
+    animation: moveFade 2s infinite;
+}
+
+   @keyframes moveFade {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    50% {
+        transform: translateY(-30px);
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

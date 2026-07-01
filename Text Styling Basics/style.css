@@ -1,0 +1,15 @@
+h1 {
+    color: darkblue;
+    font-size: 40px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+p {
+    color: rgb(41, 41, 156);
+    font-size: 18px;
+    font-family: Georgia, serif;
+    line-height: 1.8;
+    text-align: center;
+}

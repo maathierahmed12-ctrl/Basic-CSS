@@ -1,0 +1,19 @@
+body{
+
+    margin: 0;
+}
+
+.hero{
+    
+    background-color: rgb(75, 3, 3);
+    background-image: url('../Background Styling\images (1).jpg');
+    background-size: cover;
+    
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+
+     color: rgb(53, 3, 3);
+     text-align: center;
+}
